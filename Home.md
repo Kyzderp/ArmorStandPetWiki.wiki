@@ -13,3 +13,6 @@ Click here for the video vvv
 * [Admin Commands](https://github.com/Kyzderp/ArmorStandPetWiki/wiki/Admin-Commands)
 * [Pet Types](https://github.com/Kyzderp/ArmorStandPetWiki/wiki/Pet-Types)
 * [Changelog](https://github.com/Kyzderp/ArmorStandPetWiki/wiki/Changelog)
+
+
+`Copyright (c) 2016 Yi-Hsueh (Hannah) Chu. All rights reserved.`
