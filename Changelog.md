@@ -1,3 +1,11 @@
+####1.5.4
+* Fixed greetings/announces/insults remove not working properly
+* A pretty darn big refactor to properly support multi-world and make things easier in the future
+* Possibly fixed bug that may have caused improper loading of pets when (re)starting server
+* Added option to make pets cross-world, enabled by default
+* Added option to hide pets when logged out, enabled by default
+* Added /aspet delete command
+
 ####1.5.3
 * Fixed bug: Now properly accounts for other plugins that may cancel interact events
 * Fixed minor typos in displayed messages
