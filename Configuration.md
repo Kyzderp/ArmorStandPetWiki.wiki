@@ -1,5 +1,11 @@
 This page will attempt to guide you through your ArmorStandPet configuration with more detailed descriptions than the ones in the configuration file. It is recommended to read the file comments to save time and use this page if still unclear.
 
+###crossWorldPets
+If set to true, mobile pets will follow you across worlds to the Nether and the End. Doormen are unaffected and will remain in the same spot. If set to false, you can have different pets per world.
+
+###hideWhenLogout
+If set to true, mobile pets will be hidden when you log out or go to a different world if they are not cross-world. They will be respawned when you join back again. If set to false, they will just stay in the spot they were at when you logged out, visible to other players.
+
 ###followRange
 Certain pets, such as the Needy Child and Demon, will follow their owner when they get too far from the pet. followRange defines the distance in blocks at which this will trigger; the pet will just sit still until its owner goes out of the range.
 
