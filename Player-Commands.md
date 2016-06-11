@@ -29,6 +29,10 @@ Action commands cause your pet to do something.
     <td>Unbinds your pet, i.e. makes the armor stand no longer your pet, but the armor stand will remain.</td>
 </tr>
 <tr>
+    <td>aspet delete</td>
+    <td>Deletes your pet, i.e. makes the armor stand no longer your pet AND also deletes the armor stand.</td>
+</tr>
+<tr>
     <td>aspet sit</td>
     <td>Makes your pet sit down on the spot.</td>
 </tr>
