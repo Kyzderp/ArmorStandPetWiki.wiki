@@ -61,5 +61,3 @@ The Silly Walker pet is inspired by Monty Python's Ministry of Silly Walks sketc
 The Demon pet just walks and talks strangely.
 
 - **enabled:** Whether to enable the Demon pet. If set to false, it will not show up at all in the pet selection GUI.
-
-- **randomize:** This is a list of which body parts to randomize when the Demon pet is walking. If a body part is on the list, it will have a random angle assigned to it every time the pet takes a step, resulting in... interesting-looking walking animations.
