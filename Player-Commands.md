@@ -25,6 +25,10 @@ Action commands cause your pet to do something.
     <td>Makes your pet walk up to the specified player, say the message, and then return to you.</td>
 </tr>
 <tr>
+    <td>aspet goto [x y z]</td>
+    <td>Makes your pet walk to coordinates if using /aspet goto <x> <y> <z>, or go to your current location if using /aspet goto</td>
+</tr>
+<tr>
     <td>aspet ditch</td>
     <td>Unbinds your pet, i.e. makes the armor stand no longer your pet, but the armor stand will remain.</td>
 </tr>
