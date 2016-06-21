@@ -61,3 +61,15 @@ The Silly Walker pet is inspired by Monty Python's Ministry of Silly Walks sketc
 The Demon pet just walks and talks strangely.
 
 - **enabled:** Whether to enable the Demon pet. If set to false, it will not show up at all in the pet selection GUI.
+
+#ai
+These are the settings for the AI for pathfinding.
+
+###type
+Currently, you can only choose from "direct" and "AStar" pathfinding. "direct" is just the same as before; the pet will walk straight towards you, through any walls and obstacles. "AStar" is the new pathfinding that I implemented. It will look for paths over, under, or around obstacles. It can jump up one block and jump down three blocks, but if it cannot find a path to the destination it will just teleport.
+
+###maxPathRadius
+This applies only to the "AStar" pathfinding, and it limits the algorithm such that it only searches for a path in the nearby area. If this value is set to too large, you may risk crashing your server from loading too many chunks or stack overflow. Recommended values is around 30~100.
+
+###nonSolid
+These are extra blocks that should also be considered non-solid, for the purposes of pathfinding. Most blocks are already taken care of by the built-in isSolid function, but some are not, and this is where you would put them. I will also update these as necessary.
