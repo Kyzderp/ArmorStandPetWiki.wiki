@@ -47,7 +47,7 @@ Action commands cause your pet to do something.
 </table>
 
 ##Settings Commands
-Settings commands define certain attributes for your pet.
+Settings commands define certain settings or attributes for your pet. "Settings" refer to pet settings such as name, greetings, and speed. "Attributes" refer to the attributes of the armor stand itself, such as whether it shows the arms, as well as the size of the armor stand. 
 
 <table width="100%">
 <tr>
@@ -65,6 +65,14 @@ Settings commands define certain attributes for your pet.
 <tr>
     <td>aspet greetrange &lt;range&gt;</td>
     <td>Sets the greeting range in which the pet will greet players. This is for Doorman pets only.</td>
+</tr>
+<tr>
+    <td>aspet reset</td>
+    <td>Resets the settings for your pet. This does not affect equipment or the armor stand attributes.</td>
+</tr>
+<tr>
+    <td>aspet attr <arms|baseplate|visible|small> [on|off]</td>
+    <td>Toggles or sets attributes for your pet. For example, if I want to change my Needy Child to a normal-sized armor stand, I would do /aspet attr small off.</td>
 </tr>
 </table>
 
