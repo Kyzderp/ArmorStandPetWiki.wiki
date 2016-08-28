@@ -71,7 +71,7 @@ Settings commands define certain settings or attributes for your pet. "Settings"
     <td>Resets the settings for your pet. This does not affect equipment or the armor stand attributes.</td>
 </tr>
 <tr>
-    <td>aspet attr <arms|baseplate|visible|small> [on|off]</td>
+    <td>aspet attr &lt;arms|baseplate|visible|small&gt; [on|off]</td>
     <td>Toggles or sets attributes for your pet. For example, if I want to change my Needy Child to a normal-sized armor stand, I would do /aspet attr small off.</td>
 </tr>
 </table>
