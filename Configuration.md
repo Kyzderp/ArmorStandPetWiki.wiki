@@ -1,5 +1,14 @@
 This page will attempt to guide you through your ArmorStandPet configuration with more detailed descriptions than the ones in the configuration file. It is recommended to read the file comments to save time and use this page if still unclear.
 
+### debug
+If set to true, the plugin will print (a lot of) stuff in console to help debug problems. No need to enable this unless I need a log or something.
+
+### removeDupesOnLoad
+If true, when the plugin is loading pets, it will attempt to remove armor stands that may have duplicated due to server crashes or other issues that may have arisen while disabling the plugin. It does this by checking if there are very closeby (within 0.2m) armor stands with the same attributes and equipment as the one about to be loaded, so if you don't have issues with duplication and might have identical armor stands in the same area, you may not want to enable this. /aspetadmin load preserve will override this when true.
+
+### autosave
+Time in seconds between automatic saving of pets. Set to 0 for no autosave. Server must be restarted to apply changes to this, /aspetadmin reload will not.
+
 ### crossWorldPets
 If set to true, mobile pets will follow you across worlds to the Nether and the End. Doormen are unaffected and will remain in the same spot. If set to false, you can have different pets per world.
 
