@@ -1,6 +1,6 @@
 Brief help pages for commands can be found ingame, by using **/aspet help**. 
 
-##Action Commands
+## Action Commands
 Action commands cause your pet to do something.
 
 <table width="100%">
@@ -46,7 +46,7 @@ Action commands cause your pet to do something.
 </tr>
 </table>
 
-##Settings Commands
+## Settings Commands
 Settings commands define certain settings or attributes for your pet. "Settings" refer to pet settings such as name, greetings, and speed. "Attributes" refer to the attributes of the armor stand itself, such as whether it shows the arms, as well as the size of the armor stand. 
 
 <table width="100%">
@@ -76,7 +76,7 @@ Settings commands define certain settings or attributes for your pet. "Settings"
 </tr>
 </table>
 
-##Utility Commands
+## Utility Commands
 Utility commands show help.
 
 <table width="100%">
@@ -94,7 +94,7 @@ Utility commands show help.
 </tr>
 </table>
 
-##Message Commands
+## Message Commands
 Message commands help you to define and edit the possible things that your pet says.
 
 <table width="100%">
